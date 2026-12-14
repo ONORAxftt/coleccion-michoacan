@@ -84,6 +84,11 @@ figcaption{font-size:12px;color:var(--mute);margin-top:10px;letter-spacing:.02em
 .mock img{width:100%;max-height:78vh;object-fit:contain}
 .mock.wide img{object-fit:cover;aspect-ratio:16/7;max-height:none}
 .mock.wide img[src*='ich-sala'],.mock.wide img[src*='ich-mesa'],.mock.wide img[src*='pp-sala']{aspect-ratio:auto;object-fit:contain;max-height:78vh}
+.brief .t1{max-width:16em}
+.obj{list-style:none;padding:0;margin:2.2em 0 0;counter-reset:o;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:1.6em 2.4em;max-width:62em}
+.obj li{counter-increment:o;border-top:1px solid rgba(255,255,255,.18);padding-top:.9em;font-size:16px;line-height:1.5;color:var(--hi)}
+.obj li::before{content:counter(o,decimal-leading-zero);display:block;font-size:12px;letter-spacing:.12em;color:var(--mute);margin-bottom:.5em}
+@media (max-width:700px){.obj{gap:1em;margin-top:1.4em}.obj li{font-size:14px;padding-top:.6em}}
 .mock.prod img{max-height:72vh}.mock.prod img[src*='mesapicos']{mix-blend-mode:multiply;max-height:62vh}
 .mock figcaption{justify-self:start}
 .cara{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center;width:min(100%,1280px)}
@@ -121,7 +126,7 @@ figcaption{font-size:12px;color:var(--mute);margin-top:10px;letter-spacing:.02em
 <p>Donde cada objeto se entiende como una extensión del territorio, como gesto de diálogo entre el sujeto acuático y los encuentros dinámicos entre los seres humanos y las entidades que habitan y actúan en él.</p></div></div></section>
 <section class="sc dark" data-d="1.5" data-ch="Inspiración" ><div class="txt body uni rise"><span class="k">Inspiración</span>
 <p class="lead2">Esta colección tomó su inspiración de las formas cotidianas del lago de Pátzcuaro.</p>
-<div class="two"><div><h3 class="t2">¿Cómo construir un diálogo entre técnicas vivas y las formas y texturas que simbolizan al lago?</h3></div>
+<div class="two"><div><h3 class="t2">¿Cómo construir un diálogo entre técnicas vivas y las formas y texturas que simbolizan el lago?</h3></div>
 <div><p>La respuesta la encontré a través de la mirada fotográfica de Pátzcuaro durante el siglo XX. Con las fotografías de Edward Weston y Gabriel Figueroa, retratando la vida de esas orillas.</p><p>Ahí encontré los elementos que inspiraron esta colección: el collar de cuentas, las canoas en fila, las redes tendidas, los barandales de madera de las calles.</p></div></div></div></section>
 <section class="sc dark" data-d="1.1" data-ch="Inspiración" ><div class="dip wes"><figure><div class="fr"><img src="fig/weston-janitzio.jpg" alt=""></div><figcaption>Edward Weston · Janitzio, 1926</figcaption></figure><figure><div class="fr"><img src="fig/weston-patzcuaro.jpg" alt=""></div><figcaption>Edward Weston · Pátzcuaro</figcaption></figure></div></section>
 <section class="sc light" data-d="1.7" data-ch="Inspiración" ><div class="mood ma"><div class="mh"><span class="k">Moodboard</span><h2 class="t1">El <em>lugar</em></h2></div><div class="mg"><figure style="--i:0;grid-area:a"><img src="mood/lago.jpg" alt="" style=""><figcaption>Pescadores de mariposa al amanecer</figcaption></figure><figure style="--i:1;grid-area:b"><img src="mood/tule.jpg" alt="" style="object-position:50% 70%"><figcaption>La chuspata viva a la orilla del lago</figcaption></figure><figure style="--i:2;grid-area:c"><img src="mood/archivo.jpg" alt="" style=""><figcaption>Lago de Pátzcuaro · archivo INAH</figcaption></figure><figure style="--i:3;grid-area:d"><img src="mood/ventana.jpg" alt="" style=""><figcaption>Ventana de balaustres</figcaption></figure><figure style="--i:4;grid-area:e"><img src="mood/chuspata.jpg" alt="" style="object-position:50% 60%"><figcaption>Chuspata recién cortada</figcaption></figure></div></div></section>
