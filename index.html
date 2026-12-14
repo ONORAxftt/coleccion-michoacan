@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONORA × FTT · Gente del agua</title>
+<meta name="claude:search" content="Presentación interactiva de una colección de objetos de chuspata y cobre hechos por maestros del lago de Pátzcuaro, Michoacán. Se avanza hacia adentro, lámina por lámina: un lago en plata cuyo oleaje se vuelve cobre martillado, fotogramas de cine en blanco y negro, los primeros habitantes de la orilla y, pieza por pieza, el plano técnico que se teje y su díptico entre la referencia y el objeto en un espacio contemporáneo. Lookbook de interiorismo, presentación de colección cápsula.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200;0,300;0,400;1,200;1,300&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#121211;--hi:#ece8df;--sil:#cfcac0;--mute:#8f8a82;--paper:#f2f0eb;--fibra:#b59a66;--cobre:#a4572f;--serif:Jost,"Futura","Helvetica Neue",Arial,sans-serif;--sans:Jost,"Futura","Helvetica Neue",Arial,sans-serif;--e:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;background:var(--ink);overflow:hidden;overscroll-behavior:none}
+body{font:300 16px/1.6 var(--sans);color:var(--hi);-webkit-font-smoothing:antialiased;touch-action:none}
+img{display:block;max-width:100%}
+h1,h2,h3,p,figure{margin:0}
+em{font-family:var(--serif);font-style:italic;font-weight:200}
+#deck{position:fixed;inset:0;overflow:hidden}
+.sc{position:absolute;inset:0;visibility:hidden;opacity:0;will-change:transform,opacity;transform-origin:50% 50%;display:grid;place-items:center;padding:clamp(64px,9vh,96px) clamp(20px,5vw,72px)}
+.dark{background:var(--ink);color:var(--hi)}.light{background:var(--paper);color:var(--ink)}
+.k{font-size:12px;letter-spacing:.04em;color:var(--mute)}
+.t1{font:200 clamp(36px,5vw,72px)/1.08 var(--serif);letter-spacing:-.01em}
+.t2{font:300 clamp(24px,2.6vw,38px)/1.12 var(--serif)}
+.body p{max-width:34em;color:var(--sil);margin-top:1em;font-size:clamp(15px,1.2vw,17px)}
+.light .body p{color:#3f3d3a}
+figcaption{font-size:12px;color:var(--mute);margin-top:10px;letter-spacing:.02em}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>
+.hero{padding:0;display:block}
+#lake{position:absolute;inset:0;width:100%;height:100%}
+.hb{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:0 20px}
+.hb h1{letter-spacing:.02em;font:200 clamp(50px,9vw,150px)/.95 var(--serif);color:var(--hi);letter-spacing:-.02em}.hb h1 span{font-style:italic}
+.man .lead{font:200 clamp(22px,2.3vw,34px)/1.3 var(--serif);color:var(--hi);max-width:30em;margin:.8em 0 1.2em}
+.man .two p{margin-top:0}
+.hb p{margin:1.1em auto 0;max-width:31em;font-size:clamp(15px,1.3vw,18px);color:var(--sil)}
+.hb2{inset:auto clamp(20px,5vw,72px) clamp(56px,11vh,110px);display:block;text-align:left;max-width:640px;opacity:0}
+.hb2 p{margin:.7em 0 0}
+.still{width:min(86vw,150vh);display:grid;gap:0}
+.still img{width:100%;aspect-ratio:16/8.4;object-fit:cover}
+.still figcaption{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;gap:20px;align-items:baseline;margin-top:16px}
+.still .ct{font:300 clamp(22px,2.2vw,30px)/1.1 var(--serif);color:var(--hi)}
+.still .ct em{font-size:1em}
+.still figcaption span:nth-child(2){color:var(--sil);font-size:14px}
+.still .cr{text-align:right;white-space:nowrap}
+.txt{max-width:1100px;width:100%}
+.txt h2{margin:.25em 0 .3em;max-width:13em}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.uni h3{margin-top:1.2em;color:var(--hi)}
+.uni .lead2{font:200 clamp(24px,2.6vw,38px)/1.25 var(--serif);color:var(--hi);max-width:24em;margin:.6em 0 .4em}
+.uni .close{font:300 clamp(20px,1.9vw,27px)/1.35 var(--serif);font-style:italic;color:var(--hi);max-width:30em;margin-top:1.6em;border-top:1px solid #2b2a27;padding-top:1.1em}
+.ctr{text-align:center;display:grid;justify-items:center}.ctr h2{max-width:none}
+.mood{width:min(100%,170vh);height:76vh;display:grid;grid-template-rows:auto 1fr;gap:clamp(12px,2vh,22px)}
+.mood .mh{display:flex;align-items:baseline;gap:18px}.mood .mh h2{font-size:clamp(28px,3.2vw,46px);margin:0}
+.mg{display:grid;gap:clamp(8px,1vw,14px);min-height:0;height:100%}
+.ma .mg{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr));grid-template-areas:"b b b a a a a a c c c c" "b b b a a a a a c c c c" "b b b a a a a a d d e e" "b b b a a a a a d d e e" "b b b a a a a a d d e e" "b b b a a a a a d d e e"}
+.mb .mg{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr));grid-template-areas:"b b b a a a a a a c c c" "b b b a a a a a a c c c" "b b b a a a a a a c c c" "b b b d d d d d d c c c" "b b b d d d d d d c c c" "b b b d d d d d d c c c"}
+.mg figure{--v:clamp(0,calc(var(--l,0)*6 - var(--i)*.8 + .4),1);opacity:var(--v);transform:translateY(calc((1 - var(--v))*26px));display:flex;flex-direction:column;gap:6px;min-height:0;margin:0}
+.mg img{width:100%;flex:1 1 0;height:0;object-fit:cover;min-height:0}
+.mg figcaption{font-size:11px;letter-spacing:.04em;color:#7a766f}
+.dip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(10px,1.4vw,20px);width:min(92vw,128vh)}
+.fr{overflow:hidden;aspect-ratio:4/5;background:#1b1a18}
+.light .fr{background:#e6e2da}
+.fr img{width:100%;height:100%;object-fit:cover}
+.dip figure:first-child img{filter:grayscale(1) contrast(1.1)}
+.wes{width:min(94vw,160vh)}.wes.fgr{width:min(90vw,150vh)}.fgr .fr{aspect-ratio:1.5}.wes .fr{aspect-ratio:1.27}.wes img{filter:none!important}
+.pc b{font-weight:400;color:var(--ink)}
+.masters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:2.2em;border-top:1px solid #cfcac1;padding-top:18px}
+.masters h3{font:300 clamp(20px,1.8vw,26px)/1.1 var(--serif)}.masters span{font-size:13px;color:var(--cobre)}
+.refs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);width:min(92vw,150vh)}
+.refs img{filter:grayscale(1) contrast(1.1)}
+.refs figcaption{display:grid;gap:2px;font-size:14px;color:var(--sil)}
+.refs b{font:300 clamp(20px,1.9vw,26px)/1.1 var(--serif);color:var(--hi)}
+.plan{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center;width:min(100%,1280px)}
+.pbox{position:relative;aspect-ratio:4/3;max-height:76vh;width:100%}
+.pbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.ptx h3{font:300 clamp(34px,3.8vw,54px)/1 var(--serif)}
+.ptx .by{display:block;margin:.6em 0 1em;font-size:14px;color:var(--cobre)}
+.ptx p{color:#3f3d3a;margin:0 0 1.1em;max-width:30em}
+.ptx dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 16px;font-size:13px;border-top:1px solid #cfcac1;padding-top:12px}
+.ptx dt{color:#8a867f}.ptx dd{margin:0}
+.mock{display:grid;justify-items:center;gap:0;width:min(92vw,120vh)}
+.mock img{width:100%;max-height:78vh;object-fit:contain}
+.mock.wide img{object-fit:cover;aspect-ratio:16/7;max-height:none}
+.mock.wide img[src*='ich-sala'],.mock.wide img[src*='ich-mesa'],.mock.wide img[src*='pp-sala']{aspect-ratio:auto;object-fit:contain;max-height:78vh}
+.mock.prod img{max-height:72vh}.mock.prod img[src*='mesapicos']{mix-blend-mode:multiply;max-height:62vh}
+.mock figcaption{justify-self:start}
+.cara{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center;width:min(100%,1280px)}
+.cara h2{margin:.25em 0 .2em}.cara .sm{font-size:14px;color:#6f6c67}
+.cimg{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,.8fr);gap:14px;align-items:end;max-height:76vh}
+.cimg.one{display:flex;justify-content:center}.cimg.one img{max-height:76vh;width:auto;max-width:100%;mix-blend-mode:multiply}
+.cimg .strip{height:min(70vh,640px);width:auto;mix-blend-mode:multiply}
+.cimg figure img{width:100%;max-height:60vh;object-fit:cover}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#2b2a27;margin:2em 0;border-block:1px solid #2b2a27}
+.ways div{background:var(--ink);padding:22px 20px}.ways h3{font:300 24px/1.1 var(--serif)}.ways p{font-size:14px;margin-top:.5em}
+.cta{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;border:1px solid #d9d5cc;font-size:15px}
+.cta:hover{background:var(--hi);color:var(--ink)}.note{font-size:13px;color:var(--mute)}
+@media(max-width:820px){
+ .two,.masters,.ways{grid-template-columns:minmax(0,1fr)}.masters{grid-template-columns:1fr 1fr}
+ .dip{grid-template-columns:1fr 1fr;width:100%}.refs{width:100%}.fr{aspect-ratio:3/5}
+ .refs{grid-template-columns:1fr 1fr}.refs .fr{aspect-ratio:1}
+ .still figcaption{grid-template-columns:1fr}.still .cr{text-align:left;white-space:normal}.still img{aspect-ratio:4/3}
+ .plan{grid-template-columns:1fr;gap:14px}.pbox{max-height:40vh}.ptx dl{display:none}.ptx p{font-size:14px}
+ .txt .body p,.body p{font-size:14px}.uni .two p{margin-top:.4em}
+ .sc{padding:64px 18px 48px;overflow:hidden}
+ .t1{font-size:30px}.uni .t2{font-size:22px}.uni .close{font-size:16px;margin-top:1em}.uni .lead2{font-size:21px}.man .lead{font-size:19px}
+ .wes{grid-template-columns:1fr}.wes .fr{aspect-ratio:1.27}
+ .mood{height:auto}.mood .mg{grid-template-columns:1fr 1fr!important;grid-template-rows:none!important;grid-template-areas:none!important}.mg figure{grid-area:auto!important}.mg figure:first-child,.mb .mg figure:last-child{grid-column:1/3!important}.mb .mg figure:last-child img{height:16vh}.mg img{flex:none;height:16vh}.mg figure:first-child img{height:21vh}.mg figcaption{font-size:10px} .cara{grid-template-columns:1fr;gap:14px}.cimg .strip{height:30vh}.cimg figure img{max-height:28vh}.cimg.one img{max-height:42vh}.mock img{max-height:62vh}.mock.wide img{aspect-ratio:4/3}
+}
+</style>
+</head>
+<body>
+<div id="deck">
+<section class="sc dark hero" data-d="2.4" data-ch="Gente del agua" >
+<canvas id="lake" aria-hidden="true"></canvas>
+<div class="hb" id="hb1"><h1>Gente del <span>agua</span></h1></div></section>
+<section class="sc dark" data-d="1.6" data-ch="Gente del agua" ><div class="txt body man rise"><span class="k">Gente del agua · colección cápsula 2026</span>
+<p class="lead">Esta colección cápsula emerge del Lago de Pátzcuaro, donde el modo de vida representa una forma específica de interacción del ser humano con su entorno biofísico entre entornos estructuralmente distintos, el lacustre y el terrestre; así la vegetación, peces y humanos conformaron un mismo sistema vivo.</p>
+<div class="two"><p>Esta colección busca materializar a través de la técnica viva las relaciones simbióticas que gestaron la vida de muchos asentamientos y generaciones de seres vivos en este lago.</p>
+<p>Donde cada objeto se entiende como una extensión del territorio, como gesto de diálogo entre el sujeto acuático y los encuentros dinámicos entre los seres humanos y las entidades que habitan y actúan en él.</p></div></div></section>
+<section class="sc dark" data-d="1.5" data-ch="Inspiración" ><div class="txt body uni rise"><span class="k">Inspiración</span>
+<p class="lead2">Esta colección tomó su inspiración de las formas cotidianas del lago de Pátzcuaro.</p>
+<div class="two"><div><h3 class="t2">¿Cómo construir un diálogo entre técnicas vivas y las formas y texturas que simbolizan al lago?</h3></div>
+<div><p>La respuesta la encontré a través de la mirada fotográfica de Pátzcuaro durante el siglo XX. Con las fotografías de Edward Weston y Gabriel Figueroa, retratando la vida de esas orillas.</p><p>Ahí encontré los elementos que inspiraron esta colección: el collar de cuentas, las canoas en fila, las redes tendidas, los barandales de madera de las calles.</p></div></div></div></section>
+<section class="sc dark" data-d="1.1" data-ch="Inspiración" ><div class="dip wes"><figure><div class="fr"><img src="fig/weston-janitzio.jpg" alt=""></div><figcaption>Edward Weston · Janitzio, 1926</figcaption></figure><figure><div class="fr"><img src="fig/weston-patzcuaro.jpg" alt=""></div><figcaption>Edward Weston · Pátzcuaro</figcaption></figure></div></section>
+<section class="sc light" data-d="1.7" data-ch="Inspiración" ><div class="mood ma"><div class="mh"><span class="k">Moodboard</span><h2 class="t1">El <em>lugar</em></h2></div><div class="mg"><figure style="--i:0;grid-area:a"><img src="mood/lago.jpg" alt="" style=""><figcaption>Pescadores de mariposa al amanecer</figcaption></figure><figure style="--i:1;grid-area:b"><img src="mood/tule.jpg" alt="" style="object-position:50% 70%"><figcaption>La chuspata viva a la orilla del lago</figcaption></figure><figure style="--i:2;grid-area:c"><img src="mood/archivo.jpg" alt="" style=""><figcaption>Lago de Pátzcuaro · archivo INAH</figcaption></figure><figure style="--i:3;grid-area:d"><img src="mood/ventana.jpg" alt="" style=""><figcaption>Ventana de balaustres</figcaption></figure><figure style="--i:4;grid-area:e"><img src="mood/chuspata.jpg" alt="" style="object-position:50% 60%"><figcaption>Chuspata recién cortada</figcaption></figure></div></div></section>
+<section class="sc light" data-d="1.6" data-ch="Inspiración" ><div class="mood mb"><div class="mh"><span class="k">Moodboard</span><h2 class="t1">Sus <em>oficios</em></h2></div><div class="mg"><figure style="--i:0;grid-area:a"><img src="mood/maclovia.jpg" alt="" style="object-position:50% 30%"><figcaption><em>Maclovia</em> · Gabriel Figueroa</figcaption></figure><figure style="--i:1;grid-area:b"><img src="mood/plata.jpg" alt="" style="object-position:50% 60%"><figcaption>Plata de pescados</figcaption></figure><figure style="--i:2;grid-area:c"><img src="mood/cobre.jpg" alt="" style=""><figcaption>Cobre martillado</figcaption></figure><figure style="--i:3;grid-area:d"><img src="mood/sombrero.jpg" alt="" style=""><figcaption><em>Maclovia</em> · Gabriel Figueroa</figcaption></figure></div></div></section>
+<section class="sc light" data-d="1.2" data-ch="La colección" ><div class="txt body ctr rise"><span class="k">La colección</span><h2 class="t1" style="font-size:clamp(56px,9vw,140px)">Gente del <em>agua</em></h2><p>Ocho piezas para la mesa, el muro y la sala. Nace de las imágenes del lago y sus alrededores.</p></div></section>
+<section class="sc dark" data-d="1.0" data-ch="La colección" ><figure class="still"><img src="fig/pescador.jpg" alt="" style=""><figcaption><span class="ct">El agua <em>quieta</em></span><span>Al alba la superficie del lago se mueve apenas.</span><span class="cr"><em>Maclovia</em> (1948) · Gabriel Figueroa</span></figcaption></figure></section>
+<section class="sc dark" data-d="1.0" data-ch="La colección" ><figure class="mock wide"><img src="esc/martillado.jpg" alt=""><figcaption>El oleaje en la lámina · martillado de agua, Santa Clara del Cobre</figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="La colección" data-piece="4"><div class="plan" data-i="4"><div class="pbox"><canvas data-src="plan/icharutas.png" aria-hidden="true"></canvas></div><div class="ptx"></div></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/ich-pieza.jpg" alt=""><figcaption class="pc" data-i="4"></figcaption></figure></section>
+<section class="sc dark" data-d="1.0" data-ch="La colección" ><figure class="still"><img src="fig/flota.jpg" alt="" style=""><figcaption><span class="ct">Canoas <em>navegantes</em></span><span>Las islas salen al agua al mismo tiempo, remo contra remo.</span><span class="cr"><em>Maclovia</em> (1948) · Gabriel Figueroa</span></figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/ich-trio.jpg" alt=""><figcaption>Icharutas · tres cascos en formación, para muro</figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock wide"><img src="esc/ich-sala.jpg" alt=""><figcaption>Icharutas · instalación de muro</figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock wide"><img src="esc/ich-mesa.jpg" alt=""><figcaption>Icharutas · como pieza de mesa</figcaption></figure></section>
+<section class="sc dark" data-d="1.0" data-ch="La colección" ><figure class="still"><img src="fig/red-tejas.jpg" alt="" style=""><figcaption><span class="ct">La red y las <em>tejas</em></span><span>Varas espaciadas, la malla tendida y el ritmo de las tejas: la retícula de la orilla.</span><span class="cr"><em>Maclovia</em> (1948) · Gabriel Figueroa</span></figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="La colección" data-piece="1"><div class="plan" data-i="1"><div class="pbox"><canvas data-src="plan/reticula.png" aria-hidden="true"></canvas></div><div class="ptx"></div></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock prod"><img src="esc/reticula-pieza.jpg" alt=""><figcaption class="pc" data-i="1"></figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/reticula.jpg" alt=""><figcaption>Mantel retícula · en la mesa</figcaption></figure></section>
+<section class="sc dark" data-d="1.0" data-ch="La colección" ><figure class="still"><img src="fig/collar.jpg" alt="" style="object-position:45% 50%"><figcaption><span class="ct">El collar de <em>Maclovia</em></span><span>Cuentas y pescados de plata alrededor del cuello.</span><span class="cr"><em>Maclovia</em> (1948) · Gabriel Figueroa</span></figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="La colección" data-piece="0"><div class="plan" data-i="0"><div class="pbox"><canvas data-src="plan/peces.png" aria-hidden="true"></canvas></div><div class="ptx"></div></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock prod"><img src="esc/peces-pieza.jpg" alt=""><figcaption class="pc" data-i="0"></figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/peces.jpg" alt=""><figcaption>Mantel de peces · en la mesa</figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="La colección" data-piece="2"><div class="plan" data-i="2"><div class="pbox"><canvas data-src="plan/dospeces.png" aria-hidden="true"></canvas></div><div class="ptx"></div></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock prod"><img src="esc/dospeces-pieza.jpg" alt=""><figcaption class="pc" data-i="2"></figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/dospeces.jpg" alt=""><figcaption>Servilletero dos peces · en la mesa</figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="La colección" data-piece="3"><div class="plan" data-i="3"><div class="pbox"><canvas data-src="plan/anillo.png" aria-hidden="true"></canvas></div><div class="ptx"></div></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock prod"><img src="esc/anillo-pieza.jpg" alt=""><figcaption class="pc" data-i="3"></figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/anillo.jpg" alt=""><figcaption>Servilletero pez anillo · en la mesa</figcaption></figure></section>
+<section class="sc dark" data-d="1.0" data-ch="La colección" ><figure class="still"><img src="fig/orilla.jpg" alt="" style="object-position:30% 50%"><figcaption><span class="ct">Las redes <em>colgadas</em> en la orilla</span><span>Tendidas entre varas, las redes forman picos contra el cielo.</span><span class="cr"><em>Maclovia</em> (1948) · Gabriel Figueroa</span></figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="La colección" data-piece="6"><div class="plan" data-i="6"><div class="pbox"><canvas data-src="plan/mesapicos.png" aria-hidden="true"></canvas></div><div class="ptx"></div></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock prod"><img src="esc/mesapicos-pieza.jpg" alt=""><figcaption class="pc" data-i="6"></figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/interior.jpg" alt=""><figcaption>Mesa de picos · en la sala</figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="La colección" data-piece="7"><div class="plan" data-i="7"><div class="pbox"><canvas data-src="plan/piezapicos.png" aria-hidden="true"></canvas></div><div class="ptx"></div></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/pp-pieza.jpg" alt=""><figcaption class="pc" data-i="7"></figcaption></figure></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock wide"><img src="esc/pp-sala.jpg" alt=""><figcaption>Pieza de picos · sobre la banca de piedra</figcaption></figure></section>
+<section class="sc dark" data-d="1.0" data-ch="La colección" ><figure class="still"><img src="fig/barandal.jpg" alt="" style="aspect-ratio:auto;max-height:70vh;object-fit:contain"><figcaption><span class="ct">Los <em>barandales</em></span><span>Madera torneada sobre los muros de Pátzcuaro.</span><span class="cr"><em>Maclovia</em> (1948) · Gabriel Figueroa</span></figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="La colección" data-piece="5"><div class="plan" data-i="5"><div class="pbox"><canvas data-src="plan/geometricas.png" aria-hidden="true"></canvas></div><div class="ptx"></div></div></section>
+<section class="sc light" data-d="1.1" data-ch="La colección" ><div class="txt body ctr rise"><span class="k">Piezas geométricas</span><h2 class="t1">Dos <em>caminos</em></h2><p>Los mismos módulos de René Valdovinos llevan a dos piezas distintas: la versión ONORA, y una pieza en común que proponemos hacer con Caralarga.</p></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/geometricas-onora.jpg" alt=""><figcaption>Camino 1 · Versión ONORA · columnas de rombos, esferas y cilindros de chuspata sobre el muro</figcaption></figure></section>
+<section class="sc light" data-d="1.5" data-ch="La colección" ><div class="cara rise"><div class="body"><span class="k">Camino 2 · Propuesta de colaboración</span><h2 class="t1">ONORA × <em>Caralarga</em></h2>
+<p>El segundo camino es una posible pieza en común con Caralarga. Los módulos de René Valdovinos (rombos, esferas y cilindros, con el amarre por dentro o por fuera) se ensartan en hilos verticales, alternados con embarrilados y borlas, hasta formar un barandal suspendido sobre el muro.</p>
+<p class="sm">Cinco propuestas de ensamble: sencilla con borla, sencilla sin borla, compleja y dos extras.</p></div>
+<div class="cimg one"><img src="esc/modulos.jpg" alt="Módulos de chuspata: rombos, esferas y cilindros"></div></div></section>
+<section class="sc light" data-d="1.0" data-ch="La colección" ><figure class="mock"><img src="esc/geometricas-caralarga.jpg" alt=""><figcaption>Camino 2 · Versión Caralarga · propuesta de pieza en común</figcaption></figure></section>
+<section class="sc light" data-d="1.4" data-ch="Los maestros" ><div class="txt body rise"><h2 class="t1">Memoria <em>viva</em></h2>
+<div class="masters"><div><h3>Zeferino Orobio</h3><span>Puácuaro</span></div><div><h3>Esperanza Ramírez</h3><span>Tzintzuntzan</span></div><div><h3>René Valdovinos</h3><span>Ihuatzio</span></div><div><h3>Jeovany Punzo</h3><span>Santa Clara del Cobre</span></div></div></div></section>
+<section class="sc dark" data-d="1.4" data-ch="Contacto" ><div class="txt body ctr rise"><h2 class="t1" style="font-size:clamp(56px,9vw,140px)">Gente del <em>agua</em></h2>
+<button class="cta" id="cta" style="margin-top:2.2em">Solicitar catálogo</button><p class="note" id="ctaNote" hidden>Datos de contacto por confirmar.</p></div></section>
+
+</div>
+
+<style>
+.ui{position:fixed;z-index:20;color:#fff;mix-blend-mode:difference;font-size:12px;letter-spacing:.04em}
+.mark{top:18px;left:clamp(18px,3vw,40px);font:300 15px/1 var(--sans);letter-spacing:.6em;background:none;border:0;color:inherit;cursor:pointer;padding:6px 0}
+.mark small{letter-spacing:.2em;font-size:10px;margin-left:.3em;opacity:.75}
+.idx{top:16px;right:clamp(18px,3vw,40px);background:none;border:0;color:inherit;cursor:pointer;font:inherit;padding:8px 0;min-height:32px}
+.where{left:clamp(18px,3vw,40px);bottom:18px;opacity:.7}
+.count{right:clamp(18px,3vw,40px);bottom:18px;opacity:.7;font-variant-numeric:tabular-nums}
+.bar{position:fixed;left:0;bottom:0;height:1px;background:#fff;mix-blend-mode:difference;z-index:20;width:0}
+.hint{position:fixed;left:50%;bottom:44px;translate:-50% 0;z-index:20;color:#fff;mix-blend-mode:difference;font-size:12px;opacity:.75;transition:opacity .8s}
+#menu{position:fixed;inset:0;z-index:30;background:#121211f2;color:var(--hi);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .5s var(--e)}
+#menu.on{opacity:1;pointer-events:auto}
+#menu ol{list-style:none;margin:0;padding:0;display:grid;gap:4px;min-width:min(520px,86vw)}
+#menu button{all:unset;cursor:pointer;display:flex;gap:16px;align-items:baseline;padding:6px 0;font:300 clamp(24px,3vw,36px)/1.15 var(--serif);color:#bdb8ae}
+#menu button:hover,#menu button:focus-visible{color:var(--hi)}
+#menu button span{font:300 12px var(--sans);color:var(--mute);width:2.2em}
+#menu .sub{padding-left:3.2em;display:flex;flex-wrap:wrap;gap:4px 16px;margin:2px 0 8px}
+#menu .sub button{font:300 14px var(--sans);color:var(--mute)}
+#menu .sub button:hover{color:var(--hi)}
+#close{position:absolute;top:16px;right:clamp(18px,3vw,40px);all:unset;cursor:pointer;font-size:12px;color:var(--mute);padding:8px}
+</style>
+<button class="ui mark" id="home" aria-label="Volver al inicio">ONORA<small>× FTT</small></button>
+<button class="ui idx" id="openIdx" aria-haspopup="dialog">Índice</button>
+<span class="ui where" id="where">Gente del agua</span>
+<span class="ui count" id="count">01 / 30</span>
+<div class="bar" id="bar"></div>
+<span class="hint" id="hint">Desliza para entrar</span>
+<div id="menu" role="dialog" aria-label="Índice"><button id="close">Cerrar</button><ol id="menuList"></ol></div>
+
+<script>
+{
+const P=[
+ {id:'peces',o:['collar','38% 60%',2.2,'el collar de Maclovia'],n:'Mantel de peces',by:'Zeferino Orobio · Puácuaro',t:'Una espiral de anudado de cadena y, alrededor, diez peces de la misma fibra, cada uno sujeto al borde con cuatro puntadas. Visto desde arriba es un cardumen girando alrededor del plato.',
+  f:[['Pieza','Mantel individual'],['Medidas','Ø 35 cm · peces de 8 cm'],['Material','Chuspata'],['Técnica','Anudado de cadena'],['Acabado','Sellador mate, color natural'],['Tiraje','30 piezas']]},
+ {id:'reticula',o:['redes','30% 55%',1.6,'la malla de la red'],n:'Mantel retícula',by:'Esperanza Ramírez · Tzintzuntzan',t:'Base de herrería esmaltada y forrada por completo de chuspata. El centro va en cadena vertical; los extremos, en un cruzado uno a uno que deja leer la estructura.',
+  f:[['Pieza','Mantel individual'],['Medidas','50 × 32 cm'],['Material','Herrería y chuspata'],['Técnica','Cadena vertical, cruzado 1×1'],['Acabado','Sellador mate, color natural'],['Tiraje','30 piezas']]},
+ {id:'dospeces',o:['rostros','19% 58%',2.3,'el collar, de perfil'],n:'Servilletero dos peces',by:'Zeferino Orobio · Puácuaro',t:'Dos peces que nadan en sentidos opuestos, unidos por tres puntadas y una trenza que abraza la servilleta.',
+  f:[['Pieza','Servilletero'],['Medidas','10 × 9 cm'],['Material','Chuspata'],['Técnica','Anudado y trenza'],['Acabado','Sellador mate, color natural'],['Tiraje','30 piezas']]},
+ {id:'anillo',o:['pareja','63% 44%',2.4,'cuentas y pescados de plata'],n:'Servilletero pez anillo',by:'Zeferino Orobio · Puácuaro',t:'Un solo pez que se dobla hasta tocarse la cola y cerrar el anillo. Una trenza fina lo remata.',
+  f:[['Pieza','Servilletero'],['Medidas','5 × 5 cm'],['Material','Chuspata'],['Técnica','Anudado y trenza'],['Acabado','Sellador mate, color natural'],['Tiraje','30 piezas']]},
+ {id:'icharutas',o:['canoas','50% 88%',1.5,'los cascos de las canoas'],n:'Icharutas',by:'Jeovany Punzo · Santa Clara del Cobre',t:'Tres cascos de cobre, grande, mediano y chico, con las alas martilladas por fuera y el centro por dentro. Se apoyan en la mesa o se cuelgan del muro, y su silueta recuerda las canoas del lago.',
+  f:[['Pieza','Set de 3 piezas decorativas'],['Largos','41 · 35 · 29.5 cm'],['Material','Cobre'],['Técnica','Martillado de agua'],['Acabado','Color Sedona'],['Uso','Mesa o muro']]},
+ {id:'geometricas',o:['calle','62% 14%',1.9,'los barandales de madera de Pátzcuaro'],n:'Piezas geométricas',by:'René Valdovinos · Ihuatzio',t:'Esferas, cilindros y rombos, abiertos y cerrados, con alma de metal y piel de chuspata. Cada módulo se une al siguiente con perno y tuerca, y el conjunto crece hasta cubrir un muro.',
+  f:[['Pieza','Módulos para muro'],['Medidas','Esferas y rombos de 12 cm · cilindros de 9 cm'],['Material','Metal anticorrosivo y chuspata'],['Acabado','Sellador mate negro, color natural'],['Tiraje','49 piezas']]},
+ {id:'mesapicos',o:['redes-lago','46% 46%',1.35,'la red tendida al viento'],n:'Mesa de picos',by:'René Valdovinos · Ihuatzio',t:'Cuatro picos de varilla forrados de chuspata tensa, de gran formato. Funciona como mesa auxiliar o como banco, y sostiene la sala lo mismo bajo techo que junto al agua.',
+  f:[['Pieza','Mesa auxiliar o banco'],['Medidas','90 × 46 cm'],['Material','Metal anticorrosivo y chuspata'],['Acabado','Sellador mate negro, color natural'],['Tiraje','1 pieza']]},
+ {id:'piezapicos',o:['redes','58% 40%',1.45,'las redes de la orilla'],n:'Pieza de picos',by:'René Valdovinos · Ihuatzio',t:'La misma estrella de cuatro puntas en escala de mano: un objeto para mesa que se lee distinto desde cada lado.',
+  f:[['Pieza','Pieza decorativa'],['Medidas','30 × 30 cm'],['Material','Metal anticorrosivo y chuspata'],['Acabado','Sellador mate negro, color natural'],['Tiraje','1 pieza']]}
+];
+
+const deck=document.getElementById('deck'),SC=[...deck.querySelectorAll('.sc')];
+let acc=0;SC.forEach(s=>{s.d=+s.dataset.d;s.s=acc;acc+=s.d;s.rz=s.querySelector('.rise')});const TOT=acc-SC[SC.length-1].d+.05;
+document.querySelectorAll('.plan').forEach(el=>{const p=P[+el.dataset.i];el.querySelector('.ptx').innerHTML=`<h3>${p.n}</h3><span class="by">${p.by}</span><p>${p.t}</p><dl>${p.f.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`});
+document.querySelectorAll('.pc').forEach(el=>{const p=P[+el.dataset.i];el.innerHTML=`<b>${p.n}</b> · ${p.by}`});
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cl=v=>Math.min(1,Math.max(0,v)),ease=x=>1-Math.pow(1-x,3);
+let P0=0,T0=0;
+const clampT=v=>Math.min(TOT,Math.max(0,v));
+addEventListener('wheel',e=>{e.preventDefault();if(menu.classList.contains('on'))return;let d=e.deltaY;if(e.deltaMode===1)d*=16;T0=clampT(T0+d*.0022)},{passive:false});
+let ty=null;addEventListener('touchstart',e=>{ty=e.touches[0].clientY},{passive:true});
+addEventListener('touchmove',e=>{if(ty===null||menu.classList.contains('on'))return;const y=e.touches[0].clientY;T0=clampT(T0+(ty-y)*.0075);ty=y},{passive:true});
+const go=i=>{T0=clampT(SC[i].s+.04)};
+const cur=()=>{let k=0;SC.forEach((s,i)=>{if(P0>=s.s-.2)k=i});return k};
+addEventListener('keydown',e=>{if(e.key==='Escape'){menu.classList.remove('on');return}
+ if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();const k=cur();const s=SC[k];T0=P0<s.s+s.d*.5?clampT(s.s+s.d-.25):go(Math.min(SC.length-1,k+1))||T0}
+ if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(Math.max(0,cur()-1))}});
+/* menu */
+const menu=document.getElementById('menu'),ml=document.getElementById('menuList');
+const CH=['Gente del agua','Inspiración','La colección','Los maestros','Contacto'];
+const firstOf=c=>SC.findIndex(s=>s.dataset.ch===c);
+ml.innerHTML=CH.map((c,i)=>`<li><button data-go="${firstOf(c)}"><span>${String(i+1).padStart(2,'0')}</span>${c}</button>${c==='La colección'?`<div class="sub">${P.map((p,j)=>`<button data-go="${SC.findIndex(s=>s.dataset.piece==j)}">${p.n}</button>`).join('')}</div>`:''}</li>`).join('');
+ml.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;go(+b.dataset.go);menu.classList.remove('on')});
+document.getElementById('openIdx').onclick=()=>menu.classList.add('on');document.getElementById('close').onclick=()=>menu.classList.remove('on');
+document.getElementById('home').onclick=()=>go(0);
+document.getElementById('cta').onclick=()=>document.getElementById('ctaNote').hidden=false;
+const where=document.getElementById('where'),count=document.getElementById('count'),bar=document.getElementById('bar'),hint=document.getElementById('hint');
+
+const mk=(gl,fsrc)=>{const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};const p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0,1);}'));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,fsrc));gl.linkProgram(p);gl.useProgram(p);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(p,'a');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);return p};
+/* lake */
+const cv=document.getElementById('lake'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
+const fs=`precision highp float;uniform vec2 r;uniform float t,s;uniform sampler2D M;uniform sampler2D C;uniform float cA;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+float fb(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}
+float sky(vec2 p,float hz){float y=p.y-hz;float g=mix(.30,.05,clamp(y*1.5,0.,1.));
+ vec2 q=vec2(p.x*.9+t*.006,y*2.2);float c=fb(q*2.2+fb(q*1.3+t*.01)*.9);
+ float m=smoothstep(.48,.78,c)*smoothstep(-.02,.12,y)*smoothstep(.95,.25,y);
+ float lit=smoothstep(.45,.9,fb(q*2.2+vec2(.03,.06)));
+ return mix(g,.55+.45*lit,m);}
+float H(vec2 u){return texture2D(M,u).r;}
+float up(vec2 q,float hz,float ar){float L=sky(q,hz);float bh=ar*cA*.72;vec2 cu=vec2(q.x/ar,1.-(q.y-hz)/bh);
+ if(cu.y>=0.&&cu.y<=1.){vec4 c=texture2D(C,cu);L=mix(L,mix(.07,.46,c.r)*(.9+.22*(1.-c.b)),c.g);}return L;}
+void main(){vec2 p=gl_FragCoord.xy/r.y;float ar=r.x/r.y;vec2 u0=gl_FragCoord.xy/r;
+ float tilt=smoothstep(.12,.7,s),mac=smoothstep(.5,.9,s);
+ float hz=mix(.5,1.3,tilt);
+ float L;
+ if(p.y>hz){L=up(p,hz,ar);}
+ else{float d=max(hz-p.y,.003);float z=.32/d;
+  vec2 w=vec2((p.x-ar*.5)*z*.42,z*.9)+vec2(t*.003,t*.018);
+  vec2 o=vec2((p.x-ar*.5)*.42+.5,p.y*.68+.14)+vec2(t*.0006,t*.0015)*(1.-mac);
+  vec2 uv=mix(w,o,mac);
+  float e=max(1./1024.,z*.0035*(1.-mac));
+  float c0=H(uv),cx=H(uv+vec2(e,0.)),cy=H(uv+vec2(0.,e*.5));
+  float far=exp(-z*.45)*(1.-mac)+mac;
+  vec3 nn=normalize(vec3((c0-cx)*2.2*far,(c0-cy)*3.5*far,1.));
+  float refl=up(vec2(p.x+nn.x*.12,hz+d*.85+nn.y*.2),hz,ar);
+  float glint=pow(max(dot(nn,normalize(vec3(.15,.55,.82))),0.),18.)*exp(-d*1.6)*smoothstep(.35,0.,abs(p.x-ar*.56));
+  float Lw=refl*.55+.04+glint*.55+(c0-.5)*.22*exp(-z*.25);
+  Lw*=1.-.3*smoothstep(0.,.55,d);
+  float lam=max(dot(nn,normalize(vec3(-.55,.6,.58))),0.);
+  float Lm=.06+.55*c0+.25*lam+.45*pow(lam,14.);
+  L=mix(Lw,Lm,mac);}
+ L*=1.-.55*pow(length(u0-.5)*1.25,2.2);
+ L+=(h(gl_FragCoord.xy+fract(t)*91.)-.5)*.08;
+ L=pow(clamp(L,0.,1.),1.1);
+ vec3 ag=mix(vec3(.05,.05,.048),vec3(.93,.91,.86),L);
+ vec3 cu=L<.5?mix(vec3(.06,.03,.018),vec3(.58,.30,.16),L*2.):mix(vec3(.58,.30,.16),vec3(1.,.84,.66),L*2.-1.);
+ gl_FragColor=vec4(mix(ag,cu,mac*.95),1.);}`;
+let uR,uT,uS;
+if(gl){const p=mk(gl,fs);uR=gl.getUniformLocation(p,'r');uT=gl.getUniformLocation(p,'t');uS=gl.getUniformLocation(p,'s');
+ const tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);gl.texImage2D(gl.TEXTURE_2D,0,gl.LUMINANCE,1,1,0,gl.LUMINANCE,gl.UNSIGNED_BYTE,new Uint8Array([128]));
+ const mi=new Image();mi.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,tx);gl.texImage2D(gl.TEXTURE_2D,0,gl.LUMINANCE,gl.LUMINANCE,gl.UNSIGNED_BYTE,mi);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.MIRRORED_REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.MIRRORED_REPEAT)};mi.src='martillado.png';
+ const uC=gl.getUniformLocation(p,'C'),uCA=gl.getUniformLocation(p,'cA');gl.uniform1i(gl.getUniformLocation(p,'M'),0);gl.uniform1i(uC,1);gl.uniform1f(uCA,314/2048);
+ const tc=gl.createTexture();gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tc);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,1,1,0,gl.RGB,gl.UNSIGNED_BYTE,new Uint8Array([0,0,0]));gl.activeTexture(gl.TEXTURE0);
+ const ci=new Image();ci.onload=()=>{gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tc);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,ci);[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(q=>gl.texParameteri(gl.TEXTURE_2D,q,gl.LINEAR));[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(q=>gl.texParameteri(gl.TEXTURE_2D,q,gl.CLAMP_TO_EDGE));gl.activeTexture(gl.TEXTURE0)};ci.src='cerro.png'}
+const size=()=>{const d=Math.min(devicePixelRatio,1.5)*.9;cv.width=Math.round(innerWidth*d);cv.height=Math.round(innerHeight*d);if(gl)gl.viewport(0,0,cv.width,cv.height)};
+size();addEventListener('resize',size);
+const hb1=document.getElementById('hb1');
+/* weave */
+const wfs=`precision mediump float;varying vec2 v;uniform sampler2D T;uniform float p,f,ar,iar;
+void main(){vec2 u=v;float k=ar/iar;if(k>1.){u.x=(u.x-.5)*k+.5;}else{u.y=(u.y-.5)/k+.5;}
+ u=(u-.5)*1.12+.5;u.y=1.-u.y;
+ if(u.x<0.||u.x>1.||u.y<0.||u.y>1.){gl_FragColor=vec4(0);return;}
+ vec4 x=texture2D(T,u);float a=x.r,o=x.g;
+ float on=smoothstep(o-.004,o+.004,p*1.004);
+ float edge=on*(1.-smoothstep(0.,.035,p-o))*step(.001,p)*step(p,.999);
+ vec3 ink=vec3(.16,.16,.15),fib=vec3(.71,.60,.40);
+ vec3 c=mix(ink,fib,max(f,edge));
+ float al=a*on;gl_FragColor=vec4(c*al,al);}`;
+const PL=SC.filter(s=>s.dataset.piece!==undefined).map(s=>{const c=s.querySelector('canvas'),g=c.getContext('webgl',{premultipliedAlpha:true,alpha:true});const z={s,c,g,ok:false,iar:1,last:''};
+ if(g){const pr=mk(g,wfs);z.u={p:g.getUniformLocation(pr,'p'),f:g.getUniformLocation(pr,'f'),ar:g.getUniformLocation(pr,'ar'),iar:g.getUniformLocation(pr,'iar')};g.enable(g.BLEND);g.blendFunc(g.ONE,g.ONE_MINUS_SRC_ALPHA);
+  z.load=()=>{if(z.req)return;z.req=1;const im=new Image();im.onload=()=>{const t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,im);[g.TEXTURE_MIN_FILTER,g.TEXTURE_MAG_FILTER].forEach(q=>g.texParameteri(g.TEXTURE_2D,q,g.LINEAR));[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T].forEach(q=>g.texParameteri(g.TEXTURE_2D,q,g.CLAMP_TO_EDGE));z.iar=im.width/im.height;z.ok=true;z.last=''};im.src=c.dataset.src}}
+ s.pl=z;return z});
+const szPL=()=>PL.forEach(z=>{const d=Math.min(devicePixelRatio,2);z.c.width=Math.round(z.c.clientWidth*d)||1;z.c.height=Math.round(z.c.clientHeight*d)||1;if(z.g)z.g.viewport(0,0,z.c.width,z.c.height);z.last=''});
+let szd=false;addEventListener('resize',()=>{szd=false});
+SC.forEach(s=>s.mood=!!s.querySelector('.mood'));const E=.5,X=.5;let lastCh='',lastK=-1;
+const frame=ms=>{
+ P0+=(T0-P0)*(reduce?1:.06);if(Math.abs(T0-P0)<1e-4)P0=T0;
+ if(!szd){szPL();szd=true}
+ const n=SC.length;
+ SC.forEach((s,i)=>{const a=s.s,b=s.s+s.d;let o=0,sc=1;
+  if(P0<a-E||(i<n-1&&P0>b)){if(s.v){s.style.visibility='hidden';s.v=false}return}
+  if(P0<a){const e=ease(cl((P0-(a-E))/E));o=e*e*(3-2*e)*Math.min(1,e*1.6);sc=.8+.2*e;if(s.rz)s.rz.style.transform=`translateY(${(1-e)*36}px)`}
+  else if(i<n-1&&P0>b-X){const x=cl((P0-(b-X))/X);o=1-x*x*(3-2*x);sc=1.03+1.1*x*x}
+  else{o=1;sc=1+.03*cl((P0-a)/(s.d-X))}
+  if(i===0&&P0<a)o=1;
+  if(!s.v){s.style.visibility='visible';s.v=true;if(s.pl&&s.pl.load){s.pl.load();szd=false}}
+  s.style.opacity=o;s.style.transform=`scale(${sc})`;s.style.zIndex=P0<a?1:2;
+  const l=cl((P0-a)/(s.d-X));if(s.mood)s.style.setProperty('--l',reduce?1:l.toFixed(3));
+  if(i===0){if(gl){gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,reduce?0:ms/1000);gl.uniform1f(uS,l);gl.drawArrays(gl.TRIANGLES,0,3)}
+   hb1.style.opacity=cl(1-(l-.1)/.25);hb1.style.transform=`translateY(${-cl((l-.1)/.25)*20}px)`;}
+  if(s.pl&&s.pl.ok){const z=s.pl,dp=reduce?1:cl(l/.72),fp=reduce?1:cl((l-.72)/.2),key=(dp*1000|0)+'_'+(fp*100|0);if(key!==z.last){const g=z.g;g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);g.uniform1f(z.u.p,dp);g.uniform1f(z.u.f,fp);g.uniform1f(z.u.ar,z.c.width/z.c.height);g.uniform1f(z.u.iar,z.iar);g.drawArrays(g.TRIANGLES,0,3);z.last=key}}
+ });
+ const k=cur();if(k!==lastK){lastK=k;count.textContent=String(k+1).padStart(2,'0')+' / '+n;const ch=SC[k].dataset.ch;if(ch!==lastCh){where.textContent=ch;lastCh=ch}}
+ bar.style.width=(P0/TOT*100)+'%';hint.style.opacity=P0<.05?.75:0;
+ requestAnimationFrame(frame)};
+window.__seek=t=>{T0=P0=t};
+requestAnimationFrame(frame);
+
+}
+</script>
+</body>
+</html>
